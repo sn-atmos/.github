@@ -1,0 +1,3 @@
+{
+  "extends": ["github>statnett/renovate-config"]
+}
